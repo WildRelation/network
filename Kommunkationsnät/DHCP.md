@@ -1,0 +1,1 @@
+Det kan hända att när DHCP använvder broadcast och passerar inte routrar. Då behövs en relay ([[DHCP Relay]]) eftersom DHCP-server sitter i ett annat subnät.

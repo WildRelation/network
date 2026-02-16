@@ -1,0 +1,1 @@
+`Blockera 192.168.1.0/24 → blockerar ALL trafik från det nätverket`

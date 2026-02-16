@@ -1,0 +1,1 @@
+Nät routern är direkt kopplad till som [[Access Port]] ?

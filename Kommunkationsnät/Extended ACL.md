@@ -1,0 +1,1 @@
+Blockera 192.168.1.10 från att nå 10.0.0.5 på port 80 (HTTP) men tillåt allt annat
